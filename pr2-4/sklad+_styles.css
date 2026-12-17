@@ -1,0 +1,43 @@
+/* Единая цветовая схема сайта */
+.site-header {
+    background-color: #6B9F90;
+}
+
+.site-footer {
+    background-color: #707E7A;
+}
+
+/* Акцентные кнопки в тон шапки */
+.btn-brand {
+    background-color: #6B9F90;
+    border-color: #6B9F90;
+    color: #ffffff;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+    background-color: #598779;
+    border-color: #598779;
+    color: #ffffff;
+}
+
+.btn-outline-brand {
+    color: #6B9F90;
+    border-color: #6B9F90;
+}
+
+.btn-outline-brand:hover {
+    background-color: #6B9F90;
+    color: #ffffff;
+}
+
+/* Оформление карточек и полей */
+.card {
+    border: none;
+    box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.06);
+}
+
+.map-placeholder {
+    min-height: 360px;
+    background-color: #e9ecef;
+}
