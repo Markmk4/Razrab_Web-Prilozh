@@ -1,0 +1,82 @@
+{
+  "kind": "collectionType",
+  "collectionName": "warehouses",
+  "info": {
+    "singularName": "warehouse",
+    "pluralName": "warehouses",
+    "displayName": "Warehouse"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "warehouseClass": {
+      "type": "enumeration",
+      "required": true,
+      "default": "B",
+      "enum": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "address": {
+      "type": "string",
+      "required": true
+    },
+    "latitude": {
+      "type": "float",
+      "required": true
+    },
+    "longitude": {
+      "type": "float",
+      "required": true
+    },
+    "area": {
+      "type": "integer",
+      "required": true
+    },
+    "pricePerMonth": {
+      "type": "integer",
+      "required": true
+    },
+    "heating": {
+      "type": "boolean",
+      "default": false
+    },
+    "ramp": {
+      "type": "boolean",
+      "default": false
+    },
+    "security": {
+      "type": "boolean",
+      "default": false
+    },
+    "phone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "description": {
+      "type": "text"
+    },
+    "photo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "owner": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    }
+  }
+}
